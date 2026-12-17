@@ -1,6 +1,7 @@
 import pandas as pd
-import matplotlib.pyplot as plt
 import streamlit as st
+import seaborn as sns
+import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="Admissions Explorer", page_icon="🎓")
 st.title("🎓 Graduate Admissions Explorer")
